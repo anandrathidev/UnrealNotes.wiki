@@ -38,5 +38,9 @@ Landscapes: outdoor
 
 Landscapes is divided in sections
 
+Skies: Scriptable terrain meshes optimized for scale simply giant meshes.
+sky is nothing more than a giant sphere and the sphere has material on it.
+Sky and atmosphere Go to Visual Effects The directional lights and the sky and atmosphere
+
 
  
