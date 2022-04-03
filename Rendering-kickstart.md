@@ -14,7 +14,11 @@ UE version 4.0
 
 ![image](https://user-images.githubusercontent.com/15194725/161411880-cbb7c4a4-4acc-4500-a982-beff990e5213.png)
 
-![image](https://user-images.githubusercontent.com/15194725/161415435-2660a372-8160-457b-b512-87394a377dfb.png)
 VISIBLITY 
+what is in the world, what can be seen. 
 ![image](https://user-images.githubusercontent.com/15194725/161415435-2660a372-8160-457b-b512-87394a377dfb.png)
+
+Rendering:
+![image](https://user-images.githubusercontent.com/15194725/161416118-ff9b7d72-7458-4ded-a1bc-6782b22b5195.png)
+
 
