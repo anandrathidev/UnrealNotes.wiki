@@ -22,3 +22,9 @@ Rendering:
 ![image](https://user-images.githubusercontent.com/15194725/161416118-ff9b7d72-7458-4ded-a1bc-6782b22b5195.png)
 
 
+
+![image](https://user-images.githubusercontent.com/15194725/161416582-736ac56e-0bc6-416f-b025-01f0a7637948.png)
+
+World has grid of spheres , when obj is near a sphere lightening is calculated.
+![image](https://user-images.githubusercontent.com/15194725/161417377-efc1c40b-cd9f-45dd-9f82-58c7016fa2e8.png)
+
