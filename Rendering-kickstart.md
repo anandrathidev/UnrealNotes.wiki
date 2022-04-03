@@ -13,3 +13,8 @@ UE version 4.0
 ![image](https://user-images.githubusercontent.com/15194725/161411872-8812c0c1-e768-477c-8e88-bd155e8495f7.png)
 
 ![image](https://user-images.githubusercontent.com/15194725/161411880-cbb7c4a4-4acc-4500-a982-beff990e5213.png)
+
+![image](https://user-images.githubusercontent.com/15194725/161415435-2660a372-8160-457b-b512-87394a377dfb.png)
+VISIBLITY 
+![image](https://user-images.githubusercontent.com/15194725/161415435-2660a372-8160-457b-b512-87394a377dfb.png)
+
