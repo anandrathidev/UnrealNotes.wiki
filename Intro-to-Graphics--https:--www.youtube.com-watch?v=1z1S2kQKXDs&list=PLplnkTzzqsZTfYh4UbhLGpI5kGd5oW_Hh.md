@@ -163,3 +163,16 @@ Intro to Graphics 06 - 3D Transformations
 >      [ z' ]       [       0,       0, 2/(f-n),    -2*n/(f-n)-1 ]  [ z ]
 >      [ 1  ]       [       0,       0,       0,               1 ]  [ 1 ]
 
+
+![image](https://user-images.githubusercontent.com/15194725/185117900-03c3937c-252a-481f-9503-6865437bca2b.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185118631-678327e5-3436-4778-8a9b-d624d1513df4.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185119419-43f61db2-101f-429b-a232-b9ba15960dca.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185119609-5fb1447c-1264-4625-b44e-bebc07080792.png)
+
+Homogenious Co ordinates
+![image](https://user-images.githubusercontent.com/15194725/185121930-a0270132-6ad4-49f4-9cfc-907e7cb593da.png)
+![image](https://user-images.githubusercontent.com/15194725/185132045-af3ce3dc-6240-42d8-80a4-f77837f4eaff.png)
+
