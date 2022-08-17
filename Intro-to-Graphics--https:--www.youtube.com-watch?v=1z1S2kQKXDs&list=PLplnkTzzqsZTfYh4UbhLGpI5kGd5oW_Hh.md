@@ -175,4 +175,14 @@ Intro to Graphics 06 - 3D Transformations
 Homogenious Co ordinates
 ![image](https://user-images.githubusercontent.com/15194725/185121930-a0270132-6ad4-49f4-9cfc-907e7cb593da.png)
 ![image](https://user-images.githubusercontent.com/15194725/185132045-af3ce3dc-6240-42d8-80a4-f77837f4eaff.png)
+![image](https://user-images.githubusercontent.com/15194725/185134363-e97d2e80-094b-4381-9f4f-5a7230f62b46.png)
 
+>      [ x' ]       [    n,    0,     0,    0]  [ 2/(r-l),       0,       0,    -2*l/(r-l)-1 ]  [ x ]
+>      [ y' ]   =   [    0,    n,     0,    0]  [       0, 2/(t-b),       0,    -2*b/(t-b)-1 ]  [ y ]
+>      [ z' ]       [    0,    0,   n+f,  -fn]  [       0,       0, 2/(f-n),    -2*n/(f-n)-1 ]  [ z ]
+>      [ 1  ]       [    0,    0,     0,     ]  [       0,       0,       0,               1 ]  [ 1 ]
+
+![image](https://user-images.githubusercontent.com/15194725/185135175-944f345b-9e14-4464-b632-dceedc26f571.png)
+
+First Perspective Transformation , Then Orthogonal Projection.
+![image](https://user-images.githubusercontent.com/15194725/185138407-4c71b98b-ec68-443a-8981-2cb55286ed98.png)
