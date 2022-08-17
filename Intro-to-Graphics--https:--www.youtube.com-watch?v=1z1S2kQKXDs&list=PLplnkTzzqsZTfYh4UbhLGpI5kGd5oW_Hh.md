@@ -153,3 +153,13 @@ R = RzA * RyB * RxG
 >     [ -sinA    ,  cosB*sinG                 ,   cosG * cosG                ] 
 
 >   R = RzA * RyB * RxG !=  RyB * RxG * RzA .. etc 
+
+Intro to Graphics 06 - 3D Transformations
+
+    ![image](https://user-images.githubusercontent.com/15194725/185115378-5695a5c6-535e-4e88-9696-e6ec4060907b.png)
+
+>      [ x' ]       [ 2/(r-l),       0,       0,    -2*l/(r-l)-1 ]  [ x ]
+>      [ y' ]   =   [       0, 2/(t-b),       0,    -2*b/(t-b)-1 ]  [ y ]
+>      [ z' ]       [       0,       0, 2/(f-n),    -2*n/(f-n)-1 ]  [ z ]
+>      [ 1  ]       [       0,       0,       0,               1 ]  [ 1 ]
+
