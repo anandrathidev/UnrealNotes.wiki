@@ -12,13 +12,13 @@ Intro to Graphics 02 - Math Background
 
   VECTOR OPERATIONS:
   13:34 Basic Operations (arrow representation; a and -a point to opposite directions; addition = a+b; subtraction = a-b)
-  15:13 Dot Product (it's a scalar: a.b = ax+bx * ay+by * az+bz; so a.a = |a|²)
-  16:35 Arrow Projection (projection of a over b = a.b/|b|; if |b| = 1, then projection = a.b)
+  15:13 Dot Product (it's a scalar:>  a.b = ax+bx * ay+by * az+bz; so a.a = |a|²)
+  16:35 Arrow Projection (projection of a over > b = a.b/|b|; if |b| = 1, then projection = a.b)
   18:28 Angle of Vectors (given angle θ of vectors a and b: a.b = |a||b| * cosθ; if |a| and |b| = 1, dot product a.b = cosθ)
   19:30 Perpendicular Vectors (if θ = 90°, a.b = 0 because cosθ = 0; dot product of two perpendicular vectors is zero)
   20:45 Dot Product Properties (cummulative: a.b = b.a; associative: (a.b).c = a.(b.c); and scalar multiplication: ka.b = a . kb = k(a.b) )
   21:33 Cross Product (a x b: |a|*|b| = result is perpendicular to both vectors; in 2D it's a scalar = area of the polygon formed by the vectors)
-  26:18 Cross Product Properties (it does not behave as nicely as dot product: a x b = -(b x a); (ka) x b = k(a x b); and a x (b+c) = a x b + a x c)
+  26:18 Cross Product Properties (it does not behave as nicely as dot product: > a x b = -(b x a); (ka) x b = k(a x b); and a x (b+c) = a x b + a x c)
 
   MATRICES:
   28:11 Notation (bold capital letter; members are lowercase with coordinates; 2D, 3D, and 4D are common in CG, typically 2x2, 3x3 and 4x4 but can be much larger: millions by millions)
@@ -54,12 +54,12 @@ Intro to Graphics 05 - 2D Transformations
   06:25 Scale (multiplication by a scalar: p' = sp)
   08:10 Rotation (multiplication by a matrix: p' = Rp) R = rotation matrix
   Anti clock wise rotation: 
-  [p'x / p'y]   =  px [sin@ / cos@ ] + py [ -sin@ / cos@ ]
-  [p'x / p'y]   =  [[cos@ ,-sin@]  . [px  py] 
-                   [ sin@ , cos@ ]] 
+>   [p'x / p'y]   =  px [sin@ / cos@ ] + py [ -sin@ / cos@ ]
+>   [p'x / p'y]   =  [[cos@ ,-sin@]  . [px  py] 
+>                    [ sin@ , cos@ ]] 
   Clock wise rotation: 
-  [p'x / p'y]   =  [[cos@ , sin@]  . [px  py] 
-                   [ -sin@ , cos@ ]] 
+>   [p'x / p'y]   =  [[cos@ , sin@]  . [px  py] 
+>                    [ -sin@ , cos@ ]] 
 
   14:22 The Rotation Matrix (it's an orthogonal matrix; the column vectors are perpendicular to each other; its transpose equals to its inverse)
     not all orthogonal rotational matrix are perpendicular 
@@ -70,88 +70,86 @@ Intro to Graphics 05 - 2D Transformations
          0, sy]
          
   19:57 Skew (it's the combination of rotation, scale, and negative rotation: Sk = R1 + S + R2)
-    p' = R1 . S . R2 . p 
-    Sk = R1 . S . R2 
-    p' = Sk. p
+>     p' = R1 . S . R2 . p 
+>     Sk = R1 . S . R2 
+>     p' = Sk. p
     
    SVD takes a matricx M and seperates them into these 3 matrixes M = U S Vt = orthogonal rot . diagonal scale . orthogonal rot
   21:39 SVD or Singular Value Decomposition (any matrix can be decomposed into Orthogonal, Diagonal, Orthogonal: M = USV^T)
   23:29 Homogeneous Coordinates (any series of Transformations can be simplified to one single Matrix p' = Mp = RSTRSSRSTRRTSRTTS...p)
      Homogeneous Coordinates little triock to make transformation as a Matrix Multiplication 
-     [px' ]       [ 1, 0, tx]  [px ]
-     [ py']   =   [ 0, 1, ty]  [py ]
-     [ 1  ]       [ 0, 0,  1 ] [ 1 ]
-     
-     p' = Mp = RSTRSSRSTRRTSRTTS...p
-     M = where  a, c, e .. are combined rotation scaling and Translation
-     [px' ]       [ a, c, e]  [px ]
-     [py' ]   =   [ b, d, f]  [py ]
-     [ 1  ]       [ 0, 0, 1]  [ 1 ]
+
+>      [px' ]       [ 1, 0, tx]  [px ]
+>      [ py']   =   [ 0, 1, ty]  [py ]
+>      [ 1  ]       [ 0, 0,  1 ] [ 1 ]
+>      
+>      p' = Mp = RSTRSSRSTRRTSRTTS...p
+>      M = where  a, c, e .. are combined rotation scaling and Translation
+>      [px' ]       [ a, c, e]  [px ]
+>      [py' ]   =   [ b, d, f]  [py ]
+>      [ 1  ]       [ 0, 0, 1]  [ 1 ]
      
      
   32:30 Coordinate Frames
   36:34 Positions vs Directions
      Direction Vector is vector ehih keep Direction constant with diffrent frame context 
      So Position Vector 
-```     [px' ]       [ a, c, e]  [px ]```
-     ```[py' ]   =   [ b, d, f]  [py ]```
-     ```[ 1  ]       [ 0, 0, 1]  [ 1 ]```
+>      [px' ]       [ a, c, e]  [px ]
+>      [py' ]   =   [ b, d, f]  [py ]
+>      [ 1  ]       [ 0, 0, 1]  [ 1 ]
 
-     ``Direction Vector [without translation ]  ``
-```     [px' ]       [ a, c, e]  [px ]```
-     ```[py' ]   =   [ b, d, f]  [py ]```
-     ```[ 0  ]       [ 0, 0, 1]  [ 0 ]```
+>      Direction Vector [without translation ]  
+>      [px' ]       [ a, c, e]  [px ]
+>      [py' ]   =   [ b, d, f]  [py ]
+>      [ 0  ]       [ 0, 0, 1]  [ 0 ]
      
      
-```Intro to Graphics 06 - 3D Transformations```
-  ```4x4 matrix  ```
-     ```[px' ]       [ a, d, g, j]  [px ]```
-     ```[py' ]   =   [ b, e, h, k]  [py ]```
-     ```[pz' ]       [ c, f, i, l]   [pz ]```
-     ```[ 1  ]       [ 0, 0, 0, 1]  [ 0 ]```
-
-```scale:```
-     ```[px' ]       [ sx, 0, 0, 0]  [px ]```
-     ```[py' ]   =   [ 0, sy, 0, 0]  [py ]```
-     ```[pz' ]       [ 0, 0, sz, 0]  [pz ]```
-     ```[ 1  ]       [ 0, 0, 0,  1]  [ 1 ]```
-
-```Translation:```
-     ```[px' ]       [ 1, 0, 0, tx]  [px ]```
-     ```[py' ]   =   [ 0, 1, 0, ty]  [py ]```
-     ```[pz' ]       [ 0, 0, 1, tz]  [pz ]```
-     ```[ 1  ]       [ 0, 0, 0,  1]  [ 1 ]```
-
-```Rotation:```
-  ```Rx```
-     ```[px' ]       [ 1   ,     0,    0,   0]  [px ]```
-     ```[py' ]   =   [ 0   ,  cos@, sin@,   0]  [py ]```
-     ```[pz' ]       [ 0   , -sin@, cos@,   0]  [pz ]```
-     ```[ 1  ]       [ 0   ,     0,    0,   1]  [ 1 ]```
-  ```Ry```
-     ```[px' ]       [ cos@,    0,  -sin@,    0]  [px ]```
-     ```[py' ]   =   [ 0   ,    1,      0,    0]  [py ]```
-     ```[pz' ]       [ sin@,    0,   cos@,    0]  [pz ]```
-     ```[ 1  ]       [ 0   ,     0,     0,    1]  [ 1 ]```
-
-  ```Rz```
-     ```[px' ]       [ cos@,  sin@,      0,    0]  [px ]```
-     ```[py' ]   =   [-sin@,  cos@,      0,    0]  [py ]```
-     ```[pz' ]       [    0,     0,      1,    0]  [pz ]```
-     ```[ 1  ]       [    0,     0,      0,    1]  [ 1 ]```
-
-  ```Translation:```
-  ```Yaw                               Pitch                         Roll```
-  ```[ cosA,  sinA,      0, ]      [ cosB,    0,  -sinB,   ]   [ 1   ,     0,    0,  ] ```
-  ```[-sinA,  cosA,      0, ]      [ 0   ,    1,      0,   ]   [ 0   ,  cosG, sinG,  ] ```
-  ```[    0,     0,      1, ]      [ sinB,    0,   cosB,   ]   [ 0   , -sinG, cosG,  ] ```
-
-  ```R = RzA * RyB * RxG```
-  ```= [ cosA*cosB,  cosA*sinB*sinG - sinA*sinG,   cosA*sinB*cosG + sinA*sinG ]```
-  ```  [ sinA*cosB,  sinA*sinB*sinG + sinA*sinG,   cosA*sinB*cosG + sinA*sinG ]```
-  ```  [ -sinA    ,  cosB*sinG                 ,   cosG * cosG                ]```
-
-  ```R = RzA * RyB * RxG !=  RyB * RxG * RzA .. etc ```
-
-
 Intro to Graphics 06 - 3D Transformations
+  4x4 matrix  
+     [px' ]       [ a, d, g, j]  [px ]
+     [py' ]   =   [ b, e, h, k]  [py ]
+     [pz' ]       [ c, f, i, l]   [pz ]
+     [ 1  ]       [ 0, 0, 0, 1]  [ 0 ]
+
+scale:
+     [px' ]       [ sx, 0, 0, 0]  [px ]
+     [py' ]   =   [ 0, sy, 0, 0]  [py ]
+     [pz' ]       [ 0, 0, sz, 0]  [pz ]
+     [ 1  ]       [ 0, 0, 0,  1]  [ 1 ]
+
+Translation:
+     [px' ]       [ 1, 0, 0, tx]  [px ]
+     [py' ]   =   [ 0, 1, 0, ty]  [py ]
+     [pz' ]       [ 0, 0, 1, tz]  [pz ]
+     [ 1  ]       [ 0, 0, 0,  1]  [ 1 ]
+
+Rotation:
+  Rx
+>      [px' ]       [ 1   ,     0,    0,   0]  [px ]
+>      [py' ]   =   [ 0   ,  cos@, sin@,   0]  [py ]
+>      [pz' ]       [ 0   , -sin@, cos@,   0]  [pz ]
+>      [ 1  ]       [ 0   ,     0,    0,   1]  [ 1 ]
+  Ry
+>      [px' ]       [ cos@,    0,  -sin@,    0]  [px ]
+>      [py' ]   =   [ 0   ,    1,      0,    0]  [py ]
+>      [pz' ]       [ sin@,    0,   cos@,    0]  [pz ]
+>      [ 1  ]       [ 0   ,     0,     0,    1]  [ 1 ]
+
+  Rz
+>      [px' ]       [ cos@,  sin@,      0,    0]  [px ]
+>      [py' ]   =   [-sin@,  cos@,      0,    0]  [py ]
+>      [pz' ]       [    0,     0,      1,    0]  [pz ]
+>      [ 1  ]       [    0,     0,      0,    1]  [ 1 ]
+
+Translation
+>      Yaw                               Pitch                         Roll
+>     [ cosA,  sinA,      0, ]      [ cosB,    0,  -sinB,   ]   [ 1   ,     0,    0,  ]
+>     [-sinA,  cosA,      0, ]      [ 0   ,    1,      0,   ]   [ 0   ,  cosG, sinG,  ]
+>     [    0,     0,      1, ]      [ sinB,    0,   cosB,   ]   [ 0   , -sinG, cosG,  ]
+
+R = RzA * RyB * RxG
+>     [ cosA*cosB,  cosA*sinB*sinG - sinA*sinG,   cosA*sinB*cosG + sinA*sinG ]
+>     [ sinA*cosB,  sinA*sinB*sinG + sinA*sinG,   cosA*sinB*cosG + sinA*sinG ] 
+>     [ -sinA    ,  cosB*sinG                 ,   cosG * cosG                ] 
+
+>   R = RzA * RyB * RxG !=  RyB * RxG * RzA .. etc 
