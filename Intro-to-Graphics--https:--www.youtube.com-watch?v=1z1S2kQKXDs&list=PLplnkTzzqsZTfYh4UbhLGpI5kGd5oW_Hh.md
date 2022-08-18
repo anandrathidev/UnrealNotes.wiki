@@ -192,3 +192,5 @@ First Perspective Transformation , Then Orthogonal Projection.
 ![image](https://user-images.githubusercontent.com/15194725/185432107-4a82c84f-9520-4167-98ae-eaa4acf6c3f2.png)
 
 ![image](https://user-images.githubusercontent.com/15194725/185432387-f11d5713-b1cf-4e33-afaa-3650bf324fd7.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185441785-3ef5b861-35ca-49c3-a70b-3cec384a2831.png)
