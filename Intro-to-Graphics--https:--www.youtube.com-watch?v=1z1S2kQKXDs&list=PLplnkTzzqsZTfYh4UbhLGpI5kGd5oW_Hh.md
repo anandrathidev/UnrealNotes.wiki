@@ -186,3 +186,6 @@ Homogenious Co ordinates
 
 First Perspective Transformation , Then Orthogonal Projection.
 ![image](https://user-images.githubusercontent.com/15194725/185138407-4c71b98b-ec68-443a-8981-2cb55286ed98.png)
+
+
+![image](https://user-images.githubusercontent.com/15194725/185431456-082c4ce1-1c80-4d3e-a76b-891c46fee990.png)
