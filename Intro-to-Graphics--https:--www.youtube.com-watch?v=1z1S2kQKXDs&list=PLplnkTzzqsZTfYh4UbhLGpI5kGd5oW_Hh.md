@@ -194,3 +194,18 @@ First Perspective Transformation , Then Orthogonal Projection.
 ![image](https://user-images.githubusercontent.com/15194725/185432387-f11d5713-b1cf-4e33-afaa-3650bf324fd7.png)
 
 ![image](https://user-images.githubusercontent.com/15194725/185441785-3ef5b861-35ca-49c3-a70b-3cec384a2831.png)
+
+Intro to Graphics 09 - Curves (Part 1)
+Curves 
+![image](https://user-images.githubusercontent.com/15194725/185517422-1b1624f7-d9cb-4893-8e3a-b4de754e01c3.png)
+equations
+![image](https://user-images.githubusercontent.com/15194725/185517625-6b72289e-ef84-48ac-b478-17f7596c9867.png)
+![image](https://user-images.githubusercontent.com/15194725/185517907-abb2d92c-2ec7-45ed-b661-f4783453bd8b.png)
+![image](https://user-images.githubusercontent.com/15194725/185518012-39e98374-0236-4f58-9069-c1d9813d5019.png)
+
+Implicit vs Paramteric representation:
+![image](https://user-images.githubusercontent.com/15194725/185518597-078b02a0-b526-466e-ae86-7bb382921ace.png)
+![image](https://user-images.githubusercontent.com/15194725/185518930-51bc51a5-cbb0-4661-954e-54cc4086ae88.png)
+
+
+
