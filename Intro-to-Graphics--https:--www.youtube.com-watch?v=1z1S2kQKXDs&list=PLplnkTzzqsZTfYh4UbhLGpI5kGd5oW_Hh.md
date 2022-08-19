@@ -230,6 +230,31 @@ Implicit vs Paramteric representation:
 ![image](https://user-images.githubusercontent.com/15194725/185526078-d4259c3b-15b5-4692-80ab-707085996c2c.png)
 ![image](https://user-images.githubusercontent.com/15194725/185526184-730f76ec-1eee-4fbd-bfbb-0c4347dbdd94.png)
 
+C2 continuity = 2nd derivative is continues in direction and magnitude or direction as in change of C1 continuity is same. 
+G2 continuity = 2nd derivative is continues in only direction and not magnitude
+is also called curvature continuity as radius at that point 
 ![image](https://user-images.githubusercontent.com/15194725/185532327-cf45ff42-9f2c-4d04-9ae5-bd49756a50d6.png)
 
+We don't visually care about C3 or beyond continuity 
 
+Intro to Graphics 10 - Curves (Part 2)
+
+![image](https://user-images.githubusercontent.com/15194725/185537575-c1938e6d-b6db-4a0a-8232-8bdd838c34e3.png)
+
+Can rename parameters after derivation 
+Cubic derivative = Quadratic 
+Quadratic derivative = linear
+![image](https://user-images.githubusercontent.com/15194725/185537655-c7b239ff-7769-4466-bbe8-0dc980a85f5c.png)
+
+Peice wise Bezier curve 
+![image](https://user-images.githubusercontent.com/15194725/185537905-8903c03c-d63c-4ba4-8a0d-50f84c9a3bbd.png)
+
+Topic :Intermediate control points can be avoided .
+Reparametrization : 4th order as 2nd order same shape.
+![image](https://user-images.githubusercontent.com/15194725/185539827-4b1e98f6-e226-40a8-ac33-4d0ac1b675e1.png)
+
+
+
+
+
+ 
