@@ -250,11 +250,80 @@ Peice wise Bezier curve
 ![image](https://user-images.githubusercontent.com/15194725/185537905-8903c03c-d63c-4ba4-8a0d-50f84c9a3bbd.png)
 
 Topic :Intermediate control points can be avoided .
-Reparametrization : 4th order as 2nd order same shape.
+Reparametrization : 4th order as 2nd order same shape. degree changed the speed of parameter
 ![image](https://user-images.githubusercontent.com/15194725/185539827-4b1e98f6-e226-40a8-ac33-4d0ac1b675e1.png)
 
+Below Parameter Shift only 
+![image](https://user-images.githubusercontent.com/15194725/185540104-b59109af-7b05-45c9-a95f-1b67a7a5c61d.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185540168-307f93ef-6e52-401e-a504-5ec55b8a0eca.png)
+
+Bezier curve, more general form 
+![image](https://user-images.githubusercontent.com/15194725/185548489-c41665f8-50eb-4a43-abc6-1d712c7e3d53.png)
+![image](https://user-images.githubusercontent.com/15194725/185548531-c29967e3-bd46-4461-a8d0-2aee44b52eba.png)
+![image](https://user-images.githubusercontent.com/15194725/185548649-a7cc8c6c-a464-4b66-8008-d399b52373d2.png)
+
+Weighted avg of these points , if you change weights , i.e a(t) curve will change 
+From
+![image](https://user-images.githubusercontent.com/15194725/185548887-9731813a-5410-49dc-92fe-e22da148e96f.png)
+To say 
+![image](https://user-images.githubusercontent.com/15194725/185548954-4d4846fa-09e8-404b-ad3e-10431b776ac8.png)
+More general form 
+![image](https://user-images.githubusercontent.com/15194725/185549007-a87c838f-fc33-4d5c-9582-4902b041194c.png)
+
+All weights MUST sum to 1 
+![image](https://user-images.githubusercontent.com/15194725/185549113-d1a1ff93-0ced-49f5-8459-e430ccc1755f.png)
+
+lets see why.
+![image](https://user-images.githubusercontent.com/15194725/185549154-775a94e4-fc48-4a69-8248-ec8aae427548.png)
+
+If weights do not add to 1 , they do not have Affine Variance 
+![image](https://user-images.githubusercontent.com/15194725/185549355-8dda019c-0ab0-4094-ade0-94dbdd05f8fb.png)
+
+Because we have a hidden control point 
+![image](https://user-images.githubusercontent.com/15194725/185549477-e462b905-a900-47d8-9b1b-632022a92957.png)
+
+ Other examples like B Splines 
+![image](https://user-images.githubusercontent.com/15194725/185549709-59a7f306-9c5c-4e93-8834-4560335b6bf7.png)
+
+B Splines example of Piece wise Bezier cubic curve.
+B Splines are C2 Bezier curves
+![image](https://user-images.githubusercontent.com/15194725/185549945-4d52e0a8-1ece-4a4b-a7c8-06b712011ac6.png)
+
+What if weights dont add up to 1 
+![image](https://user-images.githubusercontent.com/15194725/185550507-a8a86d15-0c4a-466f-bb6c-181cb153416e.png)
+
+Normalize the weights:
+![image](https://user-images.githubusercontent.com/15194725/185550650-7f16ffcd-90b0-4f50-b26d-dca4cca197b3.png)
+![image](https://user-images.githubusercontent.com/15194725/185550754-9e7f33d5-2ea0-4ca3-8729-d5bba848324e.png)
+![image](https://user-images.githubusercontent.com/15194725/185550868-5981ec31-8432-494f-b078-2286401bd384.png)
+![image](https://user-images.githubusercontent.com/15194725/185551024-8c4ae6df-8ee3-4017-8cf6-21709a4f60ec.png)
+![image](https://user-images.githubusercontent.com/15194725/185551092-89502b68-2f40-4aff-958c-41d7241c1c07.png)
+![image](https://user-images.githubusercontent.com/15194725/185551117-fb4bbddf-0d11-413d-99bb-6477a7357c09.png)
+![image](https://user-images.githubusercontent.com/15194725/185551279-3b84b1a7-edbe-470a-a3a7-2e6ff874ebcb.png)
+![image](https://user-images.githubusercontent.com/15194725/185551324-3ab449d1-9ebb-4508-a720-2a746b27a104.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185551701-80e57fa6-f57d-4e29-99ee-7c5a0dcf915b.png)
+
+ 
+![image](https://user-images.githubusercontent.com/15194725/185552402-dce10d32-4980-4512-a6d9-f331be75ab45.png)
+![image](https://user-images.githubusercontent.com/15194725/185552434-62d85401-1a71-4783-aec4-3544d80c8fed.png)
+
+Example of NURBS where control points are not on surface or being interpolated
+![image](https://user-images.githubusercontent.com/15194725/185552908-eae5ecb6-8803-4a86-852b-66adeda2491c.png)
+![image](https://user-images.githubusercontent.com/15194725/185553027-0b614189-1d1b-4a7e-b01c-071cd168057b.png)
+
+Organic example of NURBS 
+![image](https://user-images.githubusercontent.com/15194725/185553085-0e8ed400-a1ea-41d6-8dc9-6eb95d4da531.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185553473-45dae318-e30d-49d1-bd7e-05c4f50dc455.png)
 
 
-
+![image](https://user-images.githubusercontent.com/15194725/185553693-173a1216-c3df-4f67-b1c4-5ce273d9791d.png)
+Example of Interpolating Curve 
+In case of CatMull curve between middle points are being interpolated outside external two points .
+![image](https://user-images.githubusercontent.com/15194725/185575882-6979573e-1de1-46bf-96b8-1433a9d68bf8.png)
+CatMull curve
+![image](https://user-images.githubusercontent.com/15194725/185598686-3ec60372-2df8-4c65-b790-7aac480ccb8b.png)
 
  
