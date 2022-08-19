@@ -230,5 +230,6 @@ Implicit vs Paramteric representation:
 ![image](https://user-images.githubusercontent.com/15194725/185526078-d4259c3b-15b5-4692-80ab-707085996c2c.png)
 ![image](https://user-images.githubusercontent.com/15194725/185526184-730f76ec-1eee-4fbd-bfbb-0c4347dbdd94.png)
 
+![image](https://user-images.githubusercontent.com/15194725/185532327-cf45ff42-9f2c-4d04-9ae5-bd49756a50d6.png)
 
 
