@@ -531,6 +531,57 @@ can be accesed in vertex shader as well
 
 
 ![image](https://user-images.githubusercontent.com/15194725/185750808-abf72486-cad3-42ac-8807-f84d9d016799.png)
+![image](https://user-images.githubusercontent.com/15194725/185751589-ba46c8e5-152a-4eb9-90ed-2048fcc4f9a6.png)
+![image](https://user-images.githubusercontent.com/15194725/185751646-fbb68a4a-3e6a-4fcf-9052-e2ebfe99427e.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185752047-9f618eef-9e60-41d7-9ec4-87a71a32b4f2.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185752133-28a402f8-a7b8-4d6e-a497-1d06626ccb4f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185752228-1b0df7a3-71d7-4064-b050-e43ca8b91714.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185752269-43379f7e-4f3d-41bb-8c49-43ddca211d55.png)
+![image](https://user-images.githubusercontent.com/15194725/185752839-6f375f2e-23ef-4891-b179-3479c130ce96.png)
+![image](https://user-images.githubusercontent.com/15194725/185752867-ff0d0378-917c-4285-bf2f-6209119a3ee5.png)
+![image](https://user-images.githubusercontent.com/15194725/185752966-854392fe-627d-4f94-ae8f-fbca8de68789.png)
+
+Intro to Graphics 15 - Shading
+
+![image](https://user-images.githubusercontent.com/15194725/185753935-b43f9a7c-07ee-4596-8f8c-57dae17cc533.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185753958-f2808895-ddd3-4d82-b683-dd97d164507d.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185753996-6199f164-502c-410e-b5a2-c3e8381ea8f2.png)
+
+Where is light coming from 
+![image](https://user-images.githubusercontent.com/15194725/185754669-94f878d6-63ee-40da-8f96-03e5e5dedf46.png)
+![image](https://user-images.githubusercontent.com/15194725/185754690-c8f80048-8955-48e7-acf2-123b603aa634.png)
+![image](https://user-images.githubusercontent.com/15194725/185754696-f68ce48d-9384-4964-8554-67e6d1408ab8.png)
+![image](https://user-images.githubusercontent.com/15194725/185754703-4ed8f75e-2795-4a2d-9d95-1135ad3f3f89.png)
+![image](https://user-images.githubusercontent.com/15194725/185754747-6ace676a-144d-471e-beec-4d616966976f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185754949-14499267-8568-4ffb-aad9-d150fa479282.png)
+
+Light get spread if plane is rotated
+![image](https://user-images.githubusercontent.com/15194725/185755045-0cc45069-f0ac-407f-b24f-cc122f66c7e3.png)
+
+
+![image](https://user-images.githubusercontent.com/15194725/185755083-97a7de9f-d482-49bf-bae0-74afc8837f8b.png)
+![image](https://user-images.githubusercontent.com/15194725/185755122-66d8d072-3719-4947-9573-fe618eb85819.png)
+Bright
+![image](https://user-images.githubusercontent.com/15194725/185755200-1d7ff2d2-85cf-435c-b167-dd6a5a916cfe.png)
+Darker depens on this angle theta
+![image](https://user-images.githubusercontent.com/15194725/185755214-ae14b277-912f-4bf6-be13-feb1dc94be7c.png)
+![image](https://user-images.githubusercontent.com/15194725/185755248-7ad15c63-5276-413e-b680-cc58bf7ff778.png)
+![image](https://user-images.githubusercontent.com/15194725/185755262-36937bb5-8de2-4a61-a44b-85ac6006f804.png)
+
+
+
+
+
+
+
+
 
 
 
