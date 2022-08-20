@@ -439,5 +439,11 @@ Narrow def :image put on model
 ![image](https://user-images.githubusercontent.com/15194725/185734609-d1e80ae1-3ed2-4748-ace9-c71a4fe40e45.png)
 ![image](https://user-images.githubusercontent.com/15194725/185734612-3704a56f-2d8f-4ebc-82af-5be7bd062d66.png)
 
+Actual take object and map it to image , thats what texture mapping does
+![image](https://user-images.githubusercontent.com/15194725/185738631-5a1efa8a-7cb4-4ac8-94ca-8aa6898a75d5.png)
 
+![image](https://user-images.githubusercontent.com/15194725/185738691-4d49a3ea-bd11-4340-8be0-02d388ff978c.png)
+![image](https://user-images.githubusercontent.com/15194725/185738738-02131b8b-a40d-48ce-846d-bf67c01adb75.png)
+![image](https://user-images.githubusercontent.com/15194725/185740606-3cd3ead5-9b41-4266-9f5a-09701e011f3b.png)
+![image](https://user-images.githubusercontent.com/15194725/185740639-b113418a-f6ac-46e5-bcbe-c74d2516fa33.png)
 
