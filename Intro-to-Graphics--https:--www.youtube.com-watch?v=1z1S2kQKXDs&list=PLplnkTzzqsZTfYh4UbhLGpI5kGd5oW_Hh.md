@@ -575,18 +575,65 @@ Darker depens on this angle theta
 ![image](https://user-images.githubusercontent.com/15194725/185755248-7ad15c63-5276-413e-b680-cc58bf7ff778.png)
 ![image](https://user-images.githubusercontent.com/15194725/185755262-36937bb5-8de2-4a61-a44b-85ac6006f804.png)
 
+![image](https://user-images.githubusercontent.com/15194725/185755378-20da6135-1691-4b68-bd27-1a2a175d443c.png)
+![image](https://user-images.githubusercontent.com/15194725/185755658-a54e9208-7b60-4a37-8d1f-ca36eed24bf2.png)
+
+Specular Reflections 
+![image](https://user-images.githubusercontent.com/15194725/185755748-69f4e00a-bd86-482b-be57-abf0116f633b.png)
+Moves
+![image](https://user-images.githubusercontent.com/15194725/185755774-705794cb-c4fb-425f-b6f8-4f75d319bbce.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756168-696d78fb-c11c-4195-bdef-170db9de6d98.png)
+
+Ks = Magnitude
+Alpha = Shape 
+![image](https://user-images.githubusercontent.com/15194725/185756186-c879abed-84a7-4851-9830-04eb1278d6f1.png)
+Take out I
+![image](https://user-images.githubusercontent.com/15194725/185756287-00319961-740c-4210-9ee8-d4d9c2a1ae19.png)
+
+Wont Source of light have effect on spectacular term ?
+![image](https://user-images.githubusercontent.com/15194725/185756346-6e262da0-5151-41ec-abec-54d5473c714b.png)
+
+Phong Material model has 1/cos@ There
+![image](https://user-images.githubusercontent.com/15194725/185756394-f18c2419-df17-4465-a1d3-f4e222a91ce0.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756457-4e159ca4-28ea-4a84-ba75-8cec083b66d4.png)
+![image](https://user-images.githubusercontent.com/15194725/185756467-6d5293d8-0701-4eee-8136-a6620257eaa2.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756484-d1965bba-2378-421c-a07d-29a28afd9ed0.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756489-93589a52-7d81-4e09-8f7b-eb57a7255cd1.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756552-cbe7d8db-9919-48b6-bc74-5398cdd4f953.png)
+
+
+![image](https://user-images.githubusercontent.com/15194725/185756605-a4598ed8-588f-4110-997b-4ee5c62d3f35.png)
+![image](https://user-images.githubusercontent.com/15194725/185756624-7dccdd61-cdae-4e27-871a-f6ddb35d161a.png)
+![image](https://user-images.githubusercontent.com/15194725/185756636-532f11bc-26b5-4414-a4d9-684ef3c0564e.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756703-759bd2f8-7391-40cf-bf7f-44d0ab0d1816.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756723-cb37afff-114a-4427-b9fc-c1f56e413864.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185756803-4d5fe069-7c9a-40f6-8c5a-e01103b4e7aa.png)
+
+Blinn is circular & Phong is bit elongated
+![image](https://user-images.githubusercontent.com/15194725/185756852-34233104-84e5-4f03-8ce9-5b3c19a4727e.png)
+
+Problem with 
+![image](https://user-images.githubusercontent.com/15194725/185756926-6206ae93-4138-46bb-b5cd-a62287507762.png)
+
+Ambient Light
+![image](https://user-images.githubusercontent.com/15194725/185756965-910b8179-1a72-47e9-b11a-db221d729944.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185757008-4efc01c5-a2b7-450c-a69f-92d1470b1b2c.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185757023-4a8f13a5-6e39-472a-b009-311f9452fc42.png)
+
+Only diff between Blinn & Phong is Angle Phi is Half in Blinn
+
+![image](https://user-images.githubusercontent.com/15194725/185757690-1745b502-6d63-4a3c-8744-b02204d7371c.png)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/15194725/185758177-9f4f199e-3d87-4165-8993-56664080c99f.png)
