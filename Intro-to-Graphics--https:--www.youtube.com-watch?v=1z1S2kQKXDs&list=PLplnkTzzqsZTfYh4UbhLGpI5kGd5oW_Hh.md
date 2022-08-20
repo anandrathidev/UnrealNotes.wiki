@@ -447,3 +447,79 @@ Actual take object and map it to image , thats what texture mapping does
 ![image](https://user-images.githubusercontent.com/15194725/185740606-3cd3ead5-9b41-4266-9f5a-09701e011f3b.png)
 ![image](https://user-images.githubusercontent.com/15194725/185740639-b113418a-f6ac-46e5-bcbe-c74d2516fa33.png)
 
+Take the nearest Texel 
+![image](https://user-images.githubusercontent.com/15194725/185742576-52cdf6ff-6a18-41a4-be1a-c47074d01409.png)
+![image](https://user-images.githubusercontent.com/15194725/185742874-82d9d6e3-e4d9-4689-a8d8-9dd204c82040.png)
+![image](https://user-images.githubusercontent.com/15194725/185743167-16875a25-eeee-4169-97eb-1e18c2d3e0e4.png)
+![image](https://user-images.githubusercontent.com/15194725/185743187-8cf5a713-f6dd-4f73-ae8d-2e8ed44d3e4b.png)
+![image](https://user-images.githubusercontent.com/15194725/185743199-ef938d69-a3f3-4b30-a339-d31e912e8e4c.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185743250-915e8282-08f2-4f7c-a9bd-1c9345feb41a.png)
+![image](https://user-images.githubusercontent.com/15194725/185743656-ce917b8f-93ba-42a0-8a95-b3b8d23c8b8a.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185743947-8bd4bba4-b04c-4ac7-9d9c-75bd9fa8ed65.png)
+
+Flickering when picel is far . Why 
+![image](https://user-images.githubusercontent.com/15194725/185744720-13206639-d923-43b4-b003-348a32787353.png)
+Color changes if image is shifted see below
+![image](https://user-images.githubusercontent.com/15194725/185744776-11525a06-b1f9-41de-b3ee-9f88fed3fd3a.png)
+![image](https://user-images.githubusercontent.com/15194725/185744799-8a14ea16-137a-4f89-8583-7a1a7c3276e2.png)
+![image](https://user-images.githubusercontent.com/15194725/185744811-6ddcb027-5678-4942-aec6-94a3ec7a9bbf.png)
+This was reason for filter 
+![image](https://user-images.githubusercontent.com/15194725/185744843-343b0a90-83a2-46de-a084-4dff6aad1f6a.png)
+This can be very large , as object is moving away from camera 
+expensive for 10x10 = 100 pixels 
+![image](https://user-images.githubusercontent.com/15194725/185744744-9bd8c895-5b7f-420b-a9ba-83913e977dc0.png)
+
+Pre Filtering 
+![image](https://user-images.githubusercontent.com/15194725/185744700-7c7a40f8-622b-44ca-97d2-e3160fbc94c5.png)
+![image](https://user-images.githubusercontent.com/15194725/185744974-ffd58eb0-1009-44a2-90ac-7d97ac414d28.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185746265-f5851c87-735b-4379-9a40-60d8d651c628.png)
+Trilinear Filtering
+![image](https://user-images.githubusercontent.com/15194725/185746357-0b512cbf-490b-4c07-8bd4-cf58733ab57e.png)
+
+
+See the diff between Bilinear filter vs Minimap Tri Linear Filter
+![image](https://user-images.githubusercontent.com/15194725/185746393-6e902133-0ca0-42d5-bf9e-cc6c2e87d1b5.png)
+![image](https://user-images.githubusercontent.com/15194725/185746864-a634ed8a-3e73-4451-9849-c803b5cb2cdd.png)
+
+Can we do better ?
+If you take a pixel , it looks like this in texture space 
+![image](https://user-images.githubusercontent.com/15194725/185746897-27b778a8-96ff-40d1-8549-f04895d3f554.png)
+But filtering encapsulates that area with wights and calculates average.
+that blurred the image bit too much 
+
+We can do Anisotropic filtering minimisez overblur 
+Anisotropic filtering  can be done by GPU Hardware 
+![image](https://user-images.githubusercontent.com/15194725/185747005-0ce3c748-e2b1-418e-a380-1c8e69d4bf89.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185747178-bd1bed36-570b-46bc-9d5e-166e925091d0.png)
+
+ptex solves biggest problem that is defining this mapping
+![image](https://user-images.githubusercontent.com/15194725/185747185-0cc5bd90-2381-47d3-bdc1-f7e7beed70de.png)
+
+Mesh Colors
+![image](https://user-images.githubusercontent.com/15194725/185747237-1e508914-3448-4827-a72f-73dbd1907763.png)
+![image](https://user-images.githubusercontent.com/15194725/185747243-27899ad3-3bf1-4c8d-a11b-adcadbc7c5f2.png)
+
+
+Intro to Graphics 14 - Textures on the GPU
+
+![image](https://user-images.githubusercontent.com/15194725/185747619-b1b55b0a-7515-4a2a-893a-2f22fa228471.png)
+![image](https://user-images.githubusercontent.com/15194725/185747711-3594bed3-ad40-478a-85f1-c6fe2272ada1.png)
+
+In GPU we provide ST coordinates GPU will convert to UV coordinates 
+![image](https://user-images.githubusercontent.com/15194725/185747786-a11a99a4-7648-4cdb-8e21-c7607acf8a34.png)
+
+
+
+
+
+
+
+
+
+
+
+
