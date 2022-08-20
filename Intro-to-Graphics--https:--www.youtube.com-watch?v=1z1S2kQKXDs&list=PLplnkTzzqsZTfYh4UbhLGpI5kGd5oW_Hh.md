@@ -512,7 +512,22 @@ Intro to Graphics 14 - Textures on the GPU
 In GPU we provide ST coordinates GPU will convert to UV coordinates 
 ![image](https://user-images.githubusercontent.com/15194725/185747786-a11a99a4-7648-4cdb-8e21-c7607acf8a34.png)
 
+![image](https://user-images.githubusercontent.com/15194725/185749022-97503623-c9d1-457b-a9b5-5a1bc11674e2.png)
 
+For texture pixel outside texture 
+1. clamp to egde
+![image](https://user-images.githubusercontent.com/15194725/185749206-52259d87-51b0-4b9d-8151-856afe5a51b2.png)
+2. repeat Default Mode
+![image](https://user-images.githubusercontent.com/15194725/185749228-32467044-63cd-418b-a5e3-394343946d41.png)
+3. Mirror repeat Mode
+![image](https://user-images.githubusercontent.com/15194725/185749242-71d68c4c-c05c-4b36-b949-ef99e9eafba8.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185749765-cc69af2b-17bd-48a6-bf97-c77f1611967e.png)
+
+can be accesed in vertex shader as well
+![image](https://user-images.githubusercontent.com/15194725/185749938-8fefcb67-d7a7-47f6-81b5-d2399247c582.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185749965-5b10f8c6-23f7-4dbe-acee-827447616126.png)
 
 
 
