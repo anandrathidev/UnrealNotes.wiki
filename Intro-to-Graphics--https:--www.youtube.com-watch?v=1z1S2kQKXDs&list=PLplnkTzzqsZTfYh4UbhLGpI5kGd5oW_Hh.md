@@ -246,7 +246,7 @@ Cubic derivative = Quadratic
 Quadratic derivative = linear
 ![image](https://user-images.githubusercontent.com/15194725/185537655-c7b239ff-7769-4466-bbe8-0dc980a85f5c.png)
 
-Peice wise Bezier curve 
+Piece wise Bezier curve 
 ![image](https://user-images.githubusercontent.com/15194725/185537905-8903c03c-d63c-4ba4-8a0d-50f84c9a3bbd.png)
 
 Topic :Intermediate control points can be avoided .
@@ -320,10 +320,90 @@ Organic example of NURBS
 
 
 ![image](https://user-images.githubusercontent.com/15194725/185553693-173a1216-c3df-4f67-b1c4-5ce273d9791d.png)
+
 Example of Interpolating Curve 
 In case of CatMull curve between middle points are being interpolated outside external two points .
 ![image](https://user-images.githubusercontent.com/15194725/185575882-6979573e-1de1-46bf-96b8-1433a9d68bf8.png)
-CatMull curve
+
+CatMull curve pyramid 
 ![image](https://user-images.githubusercontent.com/15194725/185598686-3ec60372-2df8-4c65-b790-7aac480ccb8b.png)
 
+Deciding the paramtization value 
+
+![image](https://user-images.githubusercontent.com/15194725/185603917-0e62cd08-f418-4359-a668-a4e310ebd7d7.png)
+
  
+![image](https://user-images.githubusercontent.com/15194725/185604104-b9903791-320a-49d2-8aaf-4bdb2a455961.png)
+
+
+![image](https://user-images.githubusercontent.com/15194725/185604493-dc3d66c7-d1d5-48dc-9c65-5aa6d9c6bfcb.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185604858-187d273c-66fa-40c7-9290-96e4050c345d.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185605075-ebdd6e6d-9d18-4fcb-901f-aad59a579b9f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185605162-e9e5e35b-ee06-4c41-b984-43aaec69780b.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185605307-59a454db-9791-4f82-9da3-0beb3a36629f.png)
+
+
+Intro to Graphics 11 - Surfaces
+
+
+![image](https://user-images.githubusercontent.com/15194725/185614877-64f0d94a-f491-4de5-9e9f-43fac3576399.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185615157-34f92160-82d5-479c-b9d7-803db0245e86.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185615260-7c3ca6d4-b080-49a8-9ddf-43948f4db2c0.png)
+
+Infinite plane 
+![image](https://user-images.githubusercontent.com/15194725/185615489-ab4068de-1f56-4683-9030-7cf8a059e5fc.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185615694-d395c306-3aad-448b-bb13-8c98bc76ef09.png)
+
+Beizer Patch, Two parameters T for curve & S for which between 4 curve 
+![image](https://user-images.githubusercontent.com/15194725/185618405-32aa9438-b032-4d54-aac8-7d4f0d49a12e.png)
+
+Place them wherever we want in space 
+
+![image](https://user-images.githubusercontent.com/15194725/185618792-17b8d766-4dc7-49fa-ab86-89cdef7368b1.png)
+
+Then Connect them 
+![image](https://user-images.githubusercontent.com/15194725/185618872-f08cd914-971a-48ac-85ec-41b1fde721f1.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185618927-d945fa4a-f61f-49d7-a749-adf960d83738.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185624268-9ccc6bea-759a-4e41-94e6-d226601b963e.png)
+
+Polygon meshes
+![image](https://user-images.githubusercontent.com/15194725/185629714-a9835f5b-b648-47fa-ac78-583a7f4da34c.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185629865-17c73aa3-1cb0-4b69-972c-81e076ed19a7.png)
+
+Some algos might need Edges but not required 
+![image](https://user-images.githubusercontent.com/15194725/185630149-41d94280-ec47-4b54-b84f-a20be970cf64.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185630348-3b907ae0-f191-47c8-90af-d6fd4864d572.png)
+
+
+![image](https://user-images.githubusercontent.com/15194725/185631664-809b5ad9-9e35-4844-acea-62e4e9acac15.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185638153-296dcf9b-5e6f-41e7-99f8-0bffc0c19ccf.png)
+
+Intro to Graphics 12 - Triangular Meshes
+![image](https://user-images.githubusercontent.com/15194725/185725391-58a5cdd5-ed1b-4cee-a809-22b1287a9c97.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185725447-49ee1cd1-d03b-4175-a80c-84463b8e7f8e.png)
+
+But if point is inside triangle sum is equal to 1 (One). also all values are positive 
+![image](https://user-images.githubusercontent.com/15194725/185727547-71e24e1c-15e4-4c20-bcab-49c9cedeec0c.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185727605-b266f099-a64f-4166-a445-2b64aed337ea.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185727618-8d06b066-03a6-4afa-bbfe-9547f4a0f228.png)
+
+can also be used to interpolation color of pixel 
+![image](https://user-images.githubusercontent.com/15194725/185727686-c60f55b0-03a9-4402-84fd-8a7916bb72e2.png)
+
+
+
