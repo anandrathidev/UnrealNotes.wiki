@@ -417,6 +417,7 @@ Calculating Barycentric co ordinates
 
 GPU Drawing triangles 
 ![image](https://user-images.githubusercontent.com/15194725/185732767-d8f71534-22e5-4dac-bd3f-2516d2d76046.png)
+![image](https://user-images.githubusercontent.com/15194725/185727878-5845acdb-8504-491f-a714-66a3ceb8e13e.png)
 
 Some vertices occur twice or more some appear 6 times 
 ![image](https://user-images.githubusercontent.com/15194725/185733227-b56e8aa5-2503-43c6-acc7-710fd21bcbc0.png)
@@ -427,6 +428,4 @@ Some vertices occur twice or more some appear 6 times
 
  
 
-
-![image](https://user-images.githubusercontent.com/15194725/185727878-5845acdb-8504-491f-a714-66a3ceb8e13e.png)
 
