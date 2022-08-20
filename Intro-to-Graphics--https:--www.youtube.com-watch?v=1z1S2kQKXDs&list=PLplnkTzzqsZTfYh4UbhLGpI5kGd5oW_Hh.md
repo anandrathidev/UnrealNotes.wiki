@@ -530,6 +530,7 @@ can be accesed in vertex shader as well
 ![image](https://user-images.githubusercontent.com/15194725/185749965-5b10f8c6-23f7-4dbe-acee-827447616126.png)
 
 
+![image](https://user-images.githubusercontent.com/15194725/185750808-abf72486-cad3-42ac-8807-f84d9d016799.png)
 
 
 
