@@ -406,4 +406,27 @@ can also be used to interpolation color of pixel
 ![image](https://user-images.githubusercontent.com/15194725/185727686-c60f55b0-03a9-4402-84fd-8a7916bb72e2.png)
 
 
+Calculating Barycentric co ordinates 
+![image](https://user-images.githubusercontent.com/15194725/185727750-45f46537-a25d-402c-b780-cb9d9969ef35.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185727790-ce8e4aa6-20f4-44e8-bef1-6f38676fc17f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185727813-fc1c9b0d-af6b-48d0-a5fe-86f4e8d8441a.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185727889-feec4168-42c5-4f98-9a5b-e6b20b0d22d0.png)
+
+GPU Drawing triangles 
+![image](https://user-images.githubusercontent.com/15194725/185732767-d8f71534-22e5-4dac-bd3f-2516d2d76046.png)
+
+Some vertices occur twice or more some appear 6 times 
+![image](https://user-images.githubusercontent.com/15194725/185733227-b56e8aa5-2503-43c6-acc7-710fd21bcbc0.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185733306-5b2440fa-6ac6-4f30-a8d1-374f84fda6a9.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185733329-dcae1cec-5496-4601-9144-19661de55405.png)
+
+ 
+
+
+![image](https://user-images.githubusercontent.com/15194725/185727878-5845acdb-8504-491f-a714-66a3ceb8e13e.png)
 
