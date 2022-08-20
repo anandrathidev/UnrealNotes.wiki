@@ -427,5 +427,17 @@ Some vertices occur twice or more some appear 6 times
 ![image](https://user-images.githubusercontent.com/15194725/185733329-dcae1cec-5496-4601-9144-19661de55405.png)
 
  
+![image](https://user-images.githubusercontent.com/15194725/185733650-e336b031-94bc-4266-be29-d18c4d89d981.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185733775-0572c5c6-4901-44d9-adb6-d565c198c77a.png)
+
+Most efficient in terms of storage
+![image](https://user-images.githubusercontent.com/15194725/185733805-44da81c2-6736-4e3b-957f-35c0f860fa26.png)
+
+Intro to Graphics 13 - Textures
+Narrow def :image put on model 
+![image](https://user-images.githubusercontent.com/15194725/185734609-d1e80ae1-3ed2-4748-ace9-c71a4fe40e45.png)
+![image](https://user-images.githubusercontent.com/15194725/185734612-3704a56f-2d8f-4ebc-82af-5be7bd062d66.png)
+
 
 
