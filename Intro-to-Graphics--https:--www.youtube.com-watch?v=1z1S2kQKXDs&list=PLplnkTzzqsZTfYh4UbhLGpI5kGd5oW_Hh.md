@@ -641,4 +641,20 @@ Only diff between Blinn & Phong is Angle Phi is Half in Blinn
 Intro to Graphics 16 - Shading Transformations
 
 ![image](https://user-images.githubusercontent.com/15194725/185772847-c62daf52-3fd6-4021-aa6d-4bb0139c11ef.png)
+![image](https://user-images.githubusercontent.com/15194725/185772924-958da332-d5cc-42a0-a14b-ab4f25014a3d.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185773742-ec0145f7-06db-4a98-af4d-b1c8d7776614.png)
+
+Why Surface normal is so good ?
+
+![image](https://user-images.githubusercontent.com/15194725/185773851-a63df6c7-9e23-486d-8370-91a0dd25f4d3.png)
+![image](https://user-images.githubusercontent.com/15194725/185774230-33f744ac-f0bf-48bb-9649-48e2b9fe5ef7.png)
+![image](https://user-images.githubusercontent.com/15194725/185774242-7c1ff7a5-df36-4ab1-a799-81c8374c0992.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185774264-f50d00d7-ecf7-4df3-9c73-188226dc376a.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185774437-b5826345-c0ca-4674-a868-4887a637b3c0.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185774457-2926d3ea-792b-42b9-a168-92f721afcc54.png)
+
 
