@@ -657,4 +657,75 @@ Why Surface normal is so good ?
 
 ![image](https://user-images.githubusercontent.com/15194725/185774457-2926d3ea-792b-42b9-a168-92f721afcc54.png)
 
+![image](https://user-images.githubusercontent.com/15194725/185776460-b865ba03-eb54-4799-8533-e4fd735f8071.png)
+
+Not all normals are perpendicular to surface 
+![image](https://user-images.githubusercontent.com/15194725/185776480-afbcea84-13d3-425f-8585-6a6157d6dd4b.png)
+
+So need to apply inverse for Surface for Normals 
+Proof
+![image](https://user-images.githubusercontent.com/15194725/185776558-ecc6679a-7387-40d5-a850-5e12127f9d5e.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185776580-36815aec-4082-468a-9a2d-8223b5f605c3.png)
+Inverse 
+![image](https://user-images.githubusercontent.com/15194725/185776597-1f0495ff-eedd-48fe-b6c1-bc138a6d5956.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185776621-c71bcc75-b123-41fb-a12b-25a861fd847b.png)
+![image](https://user-images.githubusercontent.com/15194725/185776632-0266e05e-ee5b-481b-9813-af7adf1a2ed5.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185776673-0370b89f-bf00-4770-9a9f-5ce7e1b590d8.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185776738-60f31b26-d8e2-4c15-9b33-b1cdfb3a7f18.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185776771-ea22167a-0b29-4520-b347-a3c0b948979c.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185776776-d004f2cb-910a-4dc4-817b-42f308d353f6.png)
+![image](https://user-images.githubusercontent.com/15194725/185776817-54b50895-7c43-4299-a9eb-aea27c913dc3.png)
+
+Why Inverse Transpose works 
+![image](https://user-images.githubusercontent.com/15194725/185776841-67ed7464-1dc1-4c29-b77f-a72ccecb6bff.png)
+![image](https://user-images.githubusercontent.com/15194725/185776852-aa229fab-6ab6-4bde-960c-46aa7ce7c8fd.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185777169-34789061-aa96-4e27-8feb-0c88851a43bc.png)
+
+Intro to Graphics 17 - The Rendering Equation
+
+Rendering Equation
+![image](https://user-images.githubusercontent.com/15194725/185777367-ba653323-6655-4625-b68a-cf849a1e4fc3.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185777527-ab880197-b382-4372-99e9-2d3f5017766f.png)
+
+Rough surface reflection
+![image](https://user-images.githubusercontent.com/15194725/185777545-e231f633-bb65-4d21-80d4-d1c539d699ac.png)
+![image](https://user-images.githubusercontent.com/15194725/185777622-dd4e53c5-2df4-49e0-8597-4aeb09da4af6.png)
+![image](https://user-images.githubusercontent.com/15194725/185777681-547785c6-8b49-4d2e-87dc-7e19302f3b1b.png)
+![image](https://user-images.githubusercontent.com/15194725/185777778-deef6582-b348-44d7-8099-5d66996d55b4.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185778337-21e25e8a-c21d-4e84-9d92-36ebff19ce17.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185783825-0038edd4-1a25-47a5-b5a3-f5ee17bdc553.png)
+
+Change direction changes shape of reflection
+![image](https://user-images.githubusercontent.com/15194725/185783858-9bdc0f0d-5d5d-494a-b61c-554a0b3229db.png)
+
+we are interested din only Value corresponding to outgoing direction. 
+![image](https://user-images.githubusercontent.com/15194725/185783903-bf979521-124c-4a6d-aa17-16f4e53413c5.png)
+
+Same :
+![image](https://user-images.githubusercontent.com/15194725/185783948-25444af3-235e-491e-bdf3-be4e88d2fb99.png)
+![image](https://user-images.githubusercontent.com/15194725/185783975-da25ca38-eb0f-4b2b-b9be-1e72aa06bc26.png)
+![image](https://user-images.githubusercontent.com/15194725/185784397-b83adece-2bcd-48d3-ae81-e6578282b9b4.png)
+![image](https://user-images.githubusercontent.com/15194725/185817288-50c2903c-9a86-47c2-9768-fc39e9a59346.png)
+![image](https://user-images.githubusercontent.com/15194725/185817400-00ca1bef-87c4-4976-a287-6cf7645d99ce.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185817824-3085619b-1cff-4d8e-977f-107a9c2a3901.png)
+
+Lower value alpha smaller smaller , spectecal component gets larger 
+Lower value alpha larger close to inf , spectecal component gets sharper 
+![image](https://user-images.githubusercontent.com/15194725/185820166-a850375f-f619-44eb-8bc8-1ce08672946b.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185821176-d3653cc9-0f57-470b-ac36-dab8ede0ea22.png)
+
+Intro to Graphics 18 - Rendering Algorithms
+
 
