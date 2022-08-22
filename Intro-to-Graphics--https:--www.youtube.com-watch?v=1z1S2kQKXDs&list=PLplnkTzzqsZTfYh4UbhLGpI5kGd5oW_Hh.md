@@ -759,5 +759,10 @@ RayTracing
 ![image](https://user-images.githubusercontent.com/15194725/185839626-7cdc42f7-b2e5-43b8-a097-c2c0b5e07108.png)
 ![image](https://user-images.githubusercontent.com/15194725/185856672-9a2e5fb1-3843-4b44-8f0c-98531cb60b67.png)
 
+If triangles are really large Ray tracing is catching up , However Rasterization is most efficient
+![image](https://user-images.githubusercontent.com/15194725/185857440-4cabe00b-0249-4749-b4f2-80d2881bd0e9.png)
+![image](https://user-images.githubusercontent.com/15194725/185857903-ef33857a-ebc4-4eca-ba4b-94b80f892f55.png)
+
+
 
 
