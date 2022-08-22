@@ -764,5 +764,17 @@ If triangles are really large Ray tracing is catching up , However Rasterization
 ![image](https://user-images.githubusercontent.com/15194725/185857903-ef33857a-ebc4-4eca-ba4b-94b80f892f55.png)
 
 
+![image](https://user-images.githubusercontent.com/15194725/185868881-b6ce0698-94b2-47e1-9995-b8ef9fcd540b.png)
+
+
+Intro to Graphics 19 - Ray Tracing
+In [mathematics](https://en.wikipedia.org/wiki/Mathematics), an implicit surface is a [surface](https://en.wikipedia.org/wiki/Surface_(geometry)) in [Euclidean space](https://en.wikipedia.org/wiki/Euclidean_space) defined by an equation
+
+{\displaystyle F(x,y,z)=0.}{\displaystyle F(x,y,z)=0.}
+An implicit surface is the set of [zeros](https://en.wikipedia.org/wiki/Zero_of_a_function) of a [function of three variables](https://en.wikipedia.org/wiki/Function_of_several_real_variables). [Implicit](https://en.wikipedia.org/wiki/Implicit_function) means that the equation is not solved for x or y or z.
+
+![image](https://user-images.githubusercontent.com/15194725/185887239-e5ff3b38-fc66-4042-b007-231a47b24232.png)
+![image](https://user-images.githubusercontent.com/15194725/185887299-519f5e45-5fb8-42cd-b53f-f415498da0d1.png)
+![image](https://user-images.githubusercontent.com/15194725/185887370-73136996-ce50-42a4-8f65-236e890ccd04.png)
 
 
