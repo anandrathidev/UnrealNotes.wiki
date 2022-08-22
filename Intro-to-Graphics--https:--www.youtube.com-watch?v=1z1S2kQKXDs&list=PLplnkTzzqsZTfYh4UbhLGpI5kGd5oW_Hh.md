@@ -743,4 +743,15 @@ Most of GPU use ZBuffer Rastyerization
 ![image](https://user-images.githubusercontent.com/15194725/185828008-e6e5ce5d-0713-4d09-89ff-8c0b4fcab118.png)
 ![image](https://user-images.githubusercontent.com/15194725/185829867-38512ac2-29d2-4f4c-9a0b-da33ee78a2b8.png)
 ![image](https://user-images.githubusercontent.com/15194725/185830128-afb66387-d8df-47cc-9e52-cac2ff5e1221.png)
+![image](https://user-images.githubusercontent.com/15194725/185830382-f14c643f-acdb-4972-b22a-37eec18d2ec6.png)
+
+A-Buffer rasterization
+![image](https://user-images.githubusercontent.com/15194725/185830598-0b3c5f1c-07eb-4263-a5c7-83fd3c41b513.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185832137-ed3f0580-29ef-4c05-abc6-090aa6b354d3.png)
+![image](https://user-images.githubusercontent.com/15194725/185832173-86192889-db74-4420-ad13-821fd3117348.png)
+![image](https://user-images.githubusercontent.com/15194725/185832235-70953a9c-4693-46e1-881f-9ac5b133bb13.png)
+![image](https://user-images.githubusercontent.com/15194725/185832363-b3b3b64f-d5ad-42e6-b513-0f0d2a1425b5.png)
+
+
 
