@@ -778,3 +778,12 @@ An implicit surface is the set of [zeros](https://en.wikipedia.org/wiki/Zero_of_
 ![image](https://user-images.githubusercontent.com/15194725/185887370-73136996-ce50-42a4-8f65-236e890ccd04.png)
 
 
+![image](https://user-images.githubusercontent.com/15194725/185894092-47b6a8cb-6215-4052-ae8b-1ef9b923abc4.png)
+![image](https://user-images.githubusercontent.com/15194725/185894247-3703959c-9a15-4648-9637-2fa1a131d9a2.png)
+![image](https://user-images.githubusercontent.com/15194725/185894465-569d6d0c-4298-4fdf-8c79-a29175856de5.png)
+vector form 
+![image](https://user-images.githubusercontent.com/15194725/185894538-993d2455-fc62-4517-9d8a-35addc7a0635.png)
+![image](https://user-images.githubusercontent.com/15194725/185894590-1071309d-c123-4c82-8045-549f39ef14f4.png)
+![image](https://user-images.githubusercontent.com/15194725/185894868-45ac17f2-884d-424c-aa28-4294281d306f.png)
+
+
