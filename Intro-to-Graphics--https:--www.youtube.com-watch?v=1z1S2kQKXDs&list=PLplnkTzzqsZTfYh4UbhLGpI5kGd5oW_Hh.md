@@ -727,5 +727,20 @@ Lower value alpha larger close to inf , spectecal component gets sharper
 ![image](https://user-images.githubusercontent.com/15194725/185821176-d3653cc9-0f57-470b-ac36-dab8ede0ea22.png)
 
 Intro to Graphics 18 - Rendering Algorithms
+![image](https://user-images.githubusercontent.com/15194725/185825732-6655c780-2555-4265-9264-5fd30434f2e6.png)
+After all transformations etc 
+![image](https://user-images.githubusercontent.com/15194725/185825833-8aac5f59-938f-417a-bdd4-8627292022e6.png)
+![image](https://user-images.githubusercontent.com/15194725/185827302-563620c3-5b31-409f-9598-7e9544fec4d7.png)
+Issue 
+![image](https://user-images.githubusercontent.com/15194725/185827396-4461cc98-0945-401e-a954-099d512cb2c8.png)
+![image](https://user-images.githubusercontent.com/15194725/185827500-4c00e738-c600-4382-9679-38439198d946.png)
 
+Most of GPU use ZBuffer Rastyerization
+![image](https://user-images.githubusercontent.com/15194725/185827545-3f4cbdd7-52bb-4aa8-b202-da1efbb89336.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185827911-2f13d6ec-0fda-4b70-a148-4339c5c489aa.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185828008-e6e5ce5d-0713-4d09-89ff-8c0b4fcab118.png)
+![image](https://user-images.githubusercontent.com/15194725/185829867-38512ac2-29d2-4f4c-9a0b-da33ee78a2b8.png)
+![image](https://user-images.githubusercontent.com/15194725/185830128-afb66387-d8df-47cc-9e52-cac2ff5e1221.png)
 
