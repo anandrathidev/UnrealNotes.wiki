@@ -787,4 +787,71 @@ vector form
 ![image](https://user-images.githubusercontent.com/15194725/185894868-45ac17f2-884d-424c-aa28-4294281d306f.png)
 
 ![image](https://user-images.githubusercontent.com/15194725/185908520-5a8ace73-0df6-4457-a77a-ac9617d291a0.png)
+will  have 2 roots
+![image](https://user-images.githubusercontent.com/15194725/185908793-fcf4bd6d-00e6-444a-8379-e9e0c8c6032e.png)
+![image](https://user-images.githubusercontent.com/15194725/185909017-4f6878ae-f478-490e-bc6a-06b803d89f48.png)
+![image](https://user-images.githubusercontent.com/15194725/185909143-be3b7d29-79ba-4865-ba4c-e05a0b045cbe.png)
+![image](https://user-images.githubusercontent.com/15194725/185909358-1b8efa88-a833-435d-8d1b-8992272f1d6f.png)
+![image](https://user-images.githubusercontent.com/15194725/185909503-93c98eb1-bd3d-490a-a523-b4505c9155fb.png)
+
+implicit func of plane 
+![image](https://user-images.githubusercontent.com/15194725/185910195-e56c055e-14ec-4734-8329-81ff0e149b5a.png)
+![image](https://user-images.githubusercontent.com/15194725/185910457-295f324e-023f-45ac-8729-3461cf7c5339.png)
+
+exception d.n = 0 i.e plane normal is perpendicular to p
+![image](https://user-images.githubusercontent.com/15194725/185910704-2d88e591-1b2e-411a-9d64-0d8ac86d6a72.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185910964-a794d090-8d25-494d-bc5e-5b4029d922d1.png)
+![image](https://user-images.githubusercontent.com/15194725/185911042-e456576c-17fa-47c1-a4b3-88c314129875.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185911666-5cfa0e55-122f-4acc-b856-b7169286da32.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185912092-b0c40921-ba2e-4829-98d0-43325ff9ca9d.png)
+![image](https://user-images.githubusercontent.com/15194725/185912918-bd9789ec-c7d1-43b0-81ad-5817f9edb651.png)
+
+Ray Tracing Accelerators
+![image](https://user-images.githubusercontent.com/15194725/185913260-c0ce1203-59d9-44f5-853b-76b4d3072882.png)
+![image](https://user-images.githubusercontent.com/15194725/185913722-9332a9b2-7763-4961-a664-e3794b9d0a7c.png)
+![image](https://user-images.githubusercontent.com/15194725/185918680-14848401-c80c-4dea-af35-b379d8f36a75.png)
+
+GPU HW Ray Tracing 
+![image](https://user-images.githubusercontent.com/15194725/185919299-e1268136-94ce-41d8-9665-e9ba066aa9ff.png)
+
+GPU SW Ray Tracing 
+The Quad covering entire screen will have a pixel as many times to be run by Rasterization Shader , where we can implement Ray Tracing logic
+Vertex shader will have primary ray for us
+![image](https://user-images.githubusercontent.com/15194725/185920056-ee050ba3-06af-42e3-8297-bd5d167cec48.png)
+
+
+![image](https://user-images.githubusercontent.com/15194725/185920525-64a15378-cb72-43c7-b433-8a9c63358a38.png)
+
+Intro to Graphics 20 - Shadows & Reflections, Ray Tracing
+
+![image](https://user-images.githubusercontent.com/15194725/185922671-8e4fd4aa-a2d6-4680-bc4f-7b0504baa1ff.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185922952-3ccd600c-237f-4aac-9a84-1e6321f54be0.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185923263-b3b4bbc1-327d-4f2d-89dc-098588472ef2.png)
+
+Using finit number of bits cannot exactly represent point on the plane
+also all the math to calculate the point will bring FP error
+
+So the secondary ray on that point is interscecting the surface itself from light source .
+![image](https://user-images.githubusercontent.com/15194725/185924720-3d50bb9e-5980-44e2-8cb1-8d9718a44a1f.png)
+![image](https://user-images.githubusercontent.com/15194725/185925000-7c2654c2-9787-4a6e-8e89-71481651713d.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185925348-38254576-0169-4973-bc9e-66528aa2fd53.png)
+![image](https://user-images.githubusercontent.com/15194725/185925830-df05c863-3cf0-4085-b1cf-f822b5076aff.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185923370-7ce067e6-b44f-4f99-915c-10b22f618c62.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185936501-c02bfdde-dc5e-40d7-8154-92e980a448a7.png)
+
+reflections:
+![image](https://user-images.githubusercontent.com/15194725/185941969-12d97f32-7f68-4944-9db5-5e1c34e4bb5f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185942412-b7801afd-2413-4c59-96dc-b3c5853ce2a7.png)
+
+![image](https://user-images.githubusercontent.com/15194725/185942533-9f08ce66-6d2b-4781-9c7d-ed1aa3217c2a.png)
+![image](https://user-images.githubusercontent.com/15194725/185942579-7d2f323e-7242-47b6-bd8c-f75a2298fe33.png)
 
