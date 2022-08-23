@@ -859,5 +859,11 @@ reflections:
 
 ![image](https://user-images.githubusercontent.com/15194725/186040903-f26565cc-f813-4315-b4ab-f40c4d3a11af.png)
 
+Here Ks is same as Kr 
+we assume specular exponent is infinity Cos(phi) will disappear 
 ![image](https://user-images.githubusercontent.com/15194725/186041160-27800419-e458-4e64-a4ad-f5a89aa9ddc8.png)
+
+This can go on and on till inf  
+So we put a MAX limit 
+![image](https://user-images.githubusercontent.com/15194725/186042682-1182d41b-49d2-4829-b6fa-a4cd4fcf177e.png)
 
