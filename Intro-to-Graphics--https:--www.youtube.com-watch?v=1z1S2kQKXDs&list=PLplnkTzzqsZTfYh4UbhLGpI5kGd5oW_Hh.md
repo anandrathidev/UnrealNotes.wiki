@@ -867,3 +867,45 @@ This can go on and on till inf
 So we put a MAX limit 
 ![image](https://user-images.githubusercontent.com/15194725/186042682-1182d41b-49d2-4829-b6fa-a4cd4fcf177e.png)
 
+![image](https://user-images.githubusercontent.com/15194725/186058800-c0eec445-d1e2-4e4f-b3cf-f911aaa40285.png)
+
+Ray Types:
+![image](https://user-images.githubusercontent.com/15194725/186059604-6de1e3b6-ce13-4060-b43f-9a2afd003a3b.png)
+
+Refraction: 
+![image](https://user-images.githubusercontent.com/15194725/186058939-19fa3e0b-72d9-4ed3-803e-c724da106b1d.png)
+
+
+Intro to Graphics 21 - Sampling
+We must consider light Light sources AND from reflections as well  
+![image](https://user-images.githubusercontent.com/15194725/186082345-19070b03-50b8-4d8c-aa72-fe8d5765e1ef.png)
+
+So Equation changes to 
+![image](https://user-images.githubusercontent.com/15194725/186082924-e1cab221-d6c4-42a9-a17a-2069b0ae5410.png)
+
+Let diffuse term be black 
+![image](https://user-images.githubusercontent.com/15194725/186082980-f071737e-26af-4460-b2dc-e2d0c4509867.png)
+So if alhpha is inf this 
+![image](https://user-images.githubusercontent.com/15194725/186083166-b163a82c-9225-4a90-8a04-1bbd928f4bd8.png)
+Turns to 
+![image](https://user-images.githubusercontent.com/15194725/186083309-17754f3a-50f2-472f-ba97-c07cddd3ed6f.png)
+
+Only one direction matters , give up integral 
+
+so with Simplification 
+Also Ks = Kr 
+![image](https://user-images.githubusercontent.com/15194725/186083495-f589e957-2a60-4000-aa7a-0d724c29b16f.png)
+Above was Eq for 1979 
+
+
+Mordern method is use Sampling :
+![image](https://user-images.githubusercontent.com/15194725/186084084-7ce098fa-900a-4c4c-8bbc-512c386a8ead.png)
+![image](https://user-images.githubusercontent.com/15194725/186084287-6ffd9dd9-81ad-4c11-a302-ddd46e0bdbbf.png)
+![image](https://user-images.githubusercontent.com/15194725/186084527-09dd97ce-1a77-4427-ad36-abbb5b5f95d4.png)
+
+
+
+
+
+
+
