@@ -903,9 +903,49 @@ Mordern method is use Sampling :
 ![image](https://user-images.githubusercontent.com/15194725/186084287-6ffd9dd9-81ad-4c11-a302-ddd46e0bdbbf.png)
 ![image](https://user-images.githubusercontent.com/15194725/186084527-09dd97ce-1a77-4427-ad36-abbb5b5f95d4.png)
 
+![image](https://user-images.githubusercontent.com/15194725/186099669-4ca0ae1b-9087-4369-9ffa-0166920b8f6f.png)
+
+This Above Avg Function might look good at first glance but is a terrible Idea 
+![image](https://user-images.githubusercontent.com/15194725/186099920-59a6fd0e-705c-48f8-950a-87b48847259a.png)
+![image](https://user-images.githubusercontent.com/15194725/186100069-508ea7d3-89e7-40a8-998f-bad6ba94fcb3.png)
+![image](https://user-images.githubusercontent.com/15194725/186100178-23e94101-16f4-4670-92a4-3608032edcb2.png)
+
+Only 9 diffrent shades but we have 64 points
+![image](https://user-images.githubusercontent.com/15194725/186100293-9c02c963-044f-409a-950f-4f177750199e.png)
+![image](https://user-images.githubusercontent.com/15194725/186100531-fa86e980-c2db-4e4e-b608-a5a6fa80c5d7.png)
+
+There are lot of ways to gen random samples considerig material etc which is very large & complex topic. 
+![image](https://user-images.githubusercontent.com/15194725/186100839-33e06a36-f9d3-4ccc-b59c-a0f0a272b696.png)
+
+Softning the shadow edges 
+![image](https://user-images.githubusercontent.com/15194725/186105051-7a7b7ccb-56a3-469f-900c-a53f204e09c1.png)
+
+monte Carlo Simulation for indirect / reflected lights 
+![image](https://user-images.githubusercontent.com/15194725/186105399-cf28a52f-4f19-443d-9dd9-4039fd3cc397.png)
+
+Path Tracing can be thought as special case of Monte Carlo 
+The idea is to trace the life Path 
+![image](https://user-images.githubusercontent.com/15194725/186110493-5e4b7688-5901-4531-b735-29a73549e017.png)
+![image](https://user-images.githubusercontent.com/15194725/186110808-4793a9a3-23c2-4ed3-af43-17413c9699c2.png)
+![image](https://user-images.githubusercontent.com/15194725/186110908-49fb985d-cb9f-444b-9791-d27dfbab9cde.png)
+
+Samples Per Pixel starting from 100 to 20000 
+eventually image will converge 
+![image](https://user-images.githubusercontent.com/15194725/186111201-dad0df98-1853-42c2-9f17-f55c099a9d65.png)
+![image](https://user-images.githubusercontent.com/15194725/186111313-7e7344ad-2886-4ef5-a43f-35ae55bfc648.png)
+![image](https://user-images.githubusercontent.com/15194725/186111378-0def3ded-d958-445c-8007-5619b917256d.png)
+![image](https://user-images.githubusercontent.com/15194725/186111455-fe057471-647c-44e1-811a-458463d2bd7c.png)
+
+with Denoising algo we do not have for path tracing to complete 
+![image](https://user-images.githubusercontent.com/15194725/186111725-321bc6dd-3693-4977-9a5a-1543b45a91b9.png)
 
 
+Intro to Graphics 22 - Signal Processing
 
+If frequency is too high , samples may not be enough but thats ok because anyway we can barely hear them.
+![image](https://user-images.githubusercontent.com/15194725/186115379-f70de6d4-ef1f-4418-809f-e0f992e72459.png)
 
+low sampling rates will end up in reconstructing signal from a lower sampling rate of higher freq to a lower freq which didn't exist in original data
 
+![image](https://user-images.githubusercontent.com/15194725/186131709-dab141e5-6eb0-4328-aaed-b5e6356d8990.png)
 
