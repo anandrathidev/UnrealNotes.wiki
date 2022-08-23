@@ -947,5 +947,74 @@ If frequency is too high , samples may not be enough but thats ok because anyway
 
 low sampling rates will end up in reconstructing signal from a lower sampling rate of higher freq to a lower freq which didn't exist in original data
 
+there is a freq which probably cannot be sampled high enough 
+Aliasing : The misidentification of a signal frequency, introducing distortion or error.
+"high-frequency sounds are prone to aliasing"
+
 ![image](https://user-images.githubusercontent.com/15194725/186131709-dab141e5-6eb0-4328-aaed-b5e6356d8990.png)
 
+Pixel are not actually sqares they are samples 
+![image](https://user-images.githubusercontent.com/15194725/186135144-21250a14-fa25-465f-8a20-49b9f36dcf8c.png)
+
+Sharp Edges drops is super high freq in raster image 
+![image](https://user-images.githubusercontent.com/15194725/186135979-a200d94e-f950-427b-b104-b32e69eeda09.png)
+
+If we can smooth out edges then we wont have high freq issue
+![image](https://user-images.githubusercontent.com/15194725/186136552-6e690029-afc8-4f0b-a473-d351e11b0316.png)
+Aliasing in images
+![image](https://user-images.githubusercontent.com/15194725/186136637-af304f6c-6038-436b-9a30-ea80a2ffb0a5.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186136817-34884fc8-cc90-4ffb-a5cb-83e1f589631f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186137272-24eb0139-c08a-4d0f-8b07-69f640a43c0f.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186137568-3ee42c1c-0fca-4fd0-8b41-c1956aa23fe5.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186137791-b0640a7e-d20e-4eab-ac5e-f654454b997e.png)
+![image](https://user-images.githubusercontent.com/15194725/186138026-da55c6fb-76d6-4f94-887b-b313411e6fe8.png)
+
+Convolution is not multiplication
+
+![image](https://user-images.githubusercontent.com/15194725/186138440-d7aabc21-1956-4256-9c44-683b869b87ff.png)
+![image](https://user-images.githubusercontent.com/15194725/186138880-c09a4ca3-5cfd-463b-8989-d758998e3413.png)
+![image](https://user-images.githubusercontent.com/15194725/186138979-28802c71-7160-4bce-ab38-45df7b521b60.png)
+![image](https://user-images.githubusercontent.com/15194725/186139664-8a4f53c7-2916-410c-9c06-589d96692f20.png)
+
+Intro to Graphics 23 - Computer Animation
+![image](https://user-images.githubusercontent.com/15194725/186149667-afd32e74-d49f-4282-bd32-604aae1aa6e1.png)
+![image](https://user-images.githubusercontent.com/15194725/186152020-55a104ba-df0a-4b0a-a3d7-0c41b2c8d2d9.png)
+Encode / compress
+![image](https://user-images.githubusercontent.com/15194725/186152494-8e720ced-fede-41df-8126-f7e491593588.png)
+![image](https://user-images.githubusercontent.com/15194725/186152991-e2687c01-5f79-4db5-8c85-c1f37829cf40.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186153068-77f89538-b3a1-4a55-ae44-3c8eed3cb777.png)
+![image](https://user-images.githubusercontent.com/15194725/186153594-f0531c78-4870-43f9-a881-e13d5f5860a2.png)
+![image](https://user-images.githubusercontent.com/15194725/186153775-de04eee1-1fb2-471b-bd56-02dc84a22b5e.png)
+
+Keyframing - Linear interpolation
+![image](https://user-images.githubusercontent.com/15194725/186156747-ab98e701-c5c9-4fde-8de9-d4e37a0b7436.png)
+![image](https://user-images.githubusercontent.com/15194725/186156894-5eaebea0-0d96-4b03-9bef-8e16ab3884da.png)
+![image](https://user-images.githubusercontent.com/15194725/186157300-cf9cc642-b330-4a58-a05a-f117600d23c4.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186157446-448aba63-7c4f-457d-b088-6526871456be.png)
+![image](https://user-images.githubusercontent.com/15194725/186157702-90a3bf4f-5fe6-4c66-8cf8-812a28b3152b.png)
+![image](https://user-images.githubusercontent.com/15194725/186157800-771a7b4c-0752-42dc-8991-5f455f484f41.png)
+![image](https://user-images.githubusercontent.com/15194725/186157995-1abde099-28cf-41ba-9fc6-a3db26610091.png)
+![image](https://user-images.githubusercontent.com/15194725/186158081-8c680bde-95f1-4a9b-bc7a-fc4e2936da44.png)
+![image](https://user-images.githubusercontent.com/15194725/186158377-03f0cdb0-4fef-4457-b08b-1125cf02bf4f.png)
+![image](https://user-images.githubusercontent.com/15194725/186161301-21f4aa1f-c971-4c90-a08d-a450bdd0031e.png)
+![image](https://user-images.githubusercontent.com/15194725/186161363-60c2940c-bfa8-4d9e-94e9-dc06ee57cb19.png)
+![image](https://user-images.githubusercontent.com/15194725/186161546-9da4ec1f-87b5-4c15-96db-39ef5fa0bb66.png)
+![image](https://user-images.githubusercontent.com/15194725/186161851-2e120f5b-df91-4e66-a13d-c3756d4bcf20.png)
+![image](https://user-images.githubusercontent.com/15194725/186167688-e10beb6a-4dc1-43fa-9d63-b846c3e08b78.png)
+Transferring motion and facial expression to Ape 
+![image](https://user-images.githubusercontent.com/15194725/186167778-19c934b4-3da6-495b-8375-6827d795cdb3.png)
+
+Intro to Graphics 24 - Physics Based Animation
+
+![image](https://user-images.githubusercontent.com/15194725/186199521-918fee53-307c-459c-955a-57c1b5279e10.png)
+![image](https://user-images.githubusercontent.com/15194725/186199701-ace40276-65ff-4cb6-9316-8326e51ef260.png)
+![image](https://user-images.githubusercontent.com/15194725/186200045-50dfa3e9-575c-482c-abd7-a9d89baaa01a.png)
+![image](https://user-images.githubusercontent.com/15194725/186200281-89de0aad-3523-482f-b44f-4311179ab192.png)
+![image](https://user-images.githubusercontent.com/15194725/186200540-34f5c0f2-b249-4abf-996b-c8ed8876ed7b.png)
+![image](https://user-images.githubusercontent.com/15194725/186200822-efbf334f-4304-40a1-856f-708021dd89a1.png)
