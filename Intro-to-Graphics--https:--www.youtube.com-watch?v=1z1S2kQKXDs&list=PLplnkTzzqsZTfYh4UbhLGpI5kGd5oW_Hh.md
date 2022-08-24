@@ -1050,3 +1050,45 @@ Mass Spring system can be used in cloth , wall
 ![image](https://user-images.githubusercontent.com/15194725/186266235-ca4bd2ed-5f80-4716-a391-43438713dfab.png)
 
 ![image](https://user-images.githubusercontent.com/15194725/186266733-d62d5cce-c720-4e89-b7ad-bd2f07e45b1c.png)
+![image](https://user-images.githubusercontent.com/15194725/186289499-758e9864-cb52-47bb-acf9-55ac2027acf6.png)
+![image](https://user-images.githubusercontent.com/15194725/186289576-92536287-b20e-4d06-b965-e1bdb18ccc5c.png)
+![image](https://user-images.githubusercontent.com/15194725/186290637-e533f65d-8db4-43ff-880a-e6783c576845.png)
+![image](https://user-images.githubusercontent.com/15194725/186290685-6622d40c-a188-41e6-80a8-c36cdb8d14da.png)
+![image](https://user-images.githubusercontent.com/15194725/186290746-c1115096-c887-4b8e-ae0c-3b21b97fa9f4.png)
+![image](https://user-images.githubusercontent.com/15194725/186290871-1b3d9628-cd50-40b6-9382-68a105150afd.png)
+
+Collision:
+Collision Detection
+Collision handling
+![image](https://user-images.githubusercontent.com/15194725/186295195-9bace262-a401-4315-bbd2-67111902ecc0.png)
+![image](https://user-images.githubusercontent.com/15194725/186297424-ee25d3b3-9242-4a64-aa49-c7535ebeead3.png)
+![image](https://user-images.githubusercontent.com/15194725/186297503-9d6bbd9a-c784-482f-8ae5-9a5750b67eca.png)
+![image](https://user-images.githubusercontent.com/15194725/186297549-9f886a86-16f0-4c4b-8b03-5e3381659a1b.png)
+
+Intro to Graphics 25 - Simulation in Graphics
+
+6 DOF = 3 position , 3 rotation
+![image](https://user-images.githubusercontent.com/15194725/186299080-2d82ff2a-7e46-4985-8be3-68f185218cac.png)
+Rest in contact to avoid wasteful computations
+Stacking if collided with another body rest in contact
+![image](https://user-images.githubusercontent.com/15194725/186300961-6f832d06-c892-4199-8a8d-356d886b2567.png)
+![image](https://user-images.githubusercontent.com/15194725/186301122-ff783ead-8e03-48a8-b555-e1f269e6913f.png)
+
+Joined bodies 
+![image](https://user-images.githubusercontent.com/15194725/186301385-bfd815b4-88bd-491e-8fa8-347e667da784.png)
+![image](https://user-images.githubusercontent.com/15194725/186301433-d933e76e-e4b7-48b7-9644-6ec27b90161d.png)
+![image](https://user-images.githubusercontent.com/15194725/186304391-7557c807-46d9-4f20-9396-89c18661ece9.png)
+![image](https://user-images.githubusercontent.com/15194725/186304495-0535a337-a19b-4a08-8ceb-a41c97da6a59.png)
+![image](https://user-images.githubusercontent.com/15194725/186304767-691ffe09-a214-44de-a1ef-bdb3cb4ee58f.png)
+![image](https://user-images.githubusercontent.com/15194725/186304890-f12003da-d635-4369-b093-2deeaf108808.png)
+![image](https://user-images.githubusercontent.com/15194725/186305572-b2671ca5-b96b-4787-b48c-5175398335a0.png)
+![image](https://user-images.githubusercontent.com/15194725/186306112-6273abf6-352a-4cf0-8cca-bf574d689dab.png)
+![image](https://user-images.githubusercontent.com/15194725/186309949-e5088961-cd21-4474-a161-864bbf00c7e3.png)
+
+Hard and cannot be used for water as water is practically not compressible.
+![image](https://user-images.githubusercontent.com/15194725/186310171-0c6b9120-a7df-42ba-ad9d-d94131693bbf.png)
+
+Grid based fluid simulations or Eulirian Fluid Simulation
+![image](https://user-images.githubusercontent.com/15194725/186310699-a3f5af10-cb07-4342-a858-c9fb8189db86.png)
+![image](https://user-images.githubusercontent.com/15194725/186311526-2e1f304c-284c-4596-a664-7512989c67dd.png)
+
