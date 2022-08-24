@@ -1088,7 +1088,19 @@ Joined bodies
 Hard and cannot be used for water as water is practically not compressible.
 ![image](https://user-images.githubusercontent.com/15194725/186310171-0c6b9120-a7df-42ba-ad9d-d94131693bbf.png)
 
-Grid based fluid simulations or Eulirian Fluid Simulation
+Grid based fluid simulations or Eulirian Fluid Simulation and gas , explosions 
 ![image](https://user-images.githubusercontent.com/15194725/186310699-a3f5af10-cb07-4342-a858-c9fb8189db86.png)
 ![image](https://user-images.githubusercontent.com/15194725/186311526-2e1f304c-284c-4596-a664-7512989c67dd.png)
+
+Hybrid combine strenths of Eulerian and lagrangian fluid simulations , Grid based and particle based
+Grid based solves pressure nicely make sure that velocity field it generates is divergent free.so fluid id not suppose to compress 
+Velocity field may or may not be divergence free
+![image](https://user-images.githubusercontent.com/15194725/186324445-779dae4b-2d97-4279-ab61-113d42d247e5.png)
+![image](https://user-images.githubusercontent.com/15194725/186324964-a2c36f50-d8da-4a25-9213-f161ac31a6e2.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186325458-274b552f-5400-4517-99dc-2d739dc65598.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186325652-b6407328-c610-4a85-a0e9-293cf727b3c2.png)
+played video from 
+![image](https://user-images.githubusercontent.com/15194725/186325873-b95fe2f6-5ac9-45f8-8d9e-e17b0e664de3.png)
 
