@@ -1018,3 +1018,35 @@ Intro to Graphics 24 - Physics Based Animation
 ![image](https://user-images.githubusercontent.com/15194725/186200281-89de0aad-3523-482f-b44f-4311179ab192.png)
 ![image](https://user-images.githubusercontent.com/15194725/186200540-34f5c0f2-b249-4abf-996b-c8ed8876ed7b.png)
 ![image](https://user-images.githubusercontent.com/15194725/186200822-efbf334f-4304-40a1-856f-708021dd89a1.png)
+
+Explicit Eulers integration - adds energy to system 
+![image](https://user-images.githubusercontent.com/15194725/186259960-c1ece92d-04a4-4e69-84b1-aa0eb61b55e6.png)
+
+Implicit Eulers integration  - removes energy from system slows down
+issue here is to be able to calculate force at the end of the time stamp , 
+cannot compute force at end of timestamp using state at beginning of timestamp 
+so its circular , to able to compute state we need to know force, to be able to know force we need to know state .
+![image](https://user-images.githubusercontent.com/15194725/186260352-77f1a792-5b1a-4bdf-bdde-e418b6b62c6e.png)
+
+Something which is easier than implicit
+![image](https://user-images.githubusercontent.com/15194725/186261276-502ce323-b68c-4b8b-b012-fce145af5e63.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186261412-5d7bbec7-ae4b-4fb5-b8b9-7f51c0f45f46.png)
+
+Spring force 
+![image](https://user-images.githubusercontent.com/15194725/186261682-2afc31da-2ce0-4cae-beaf-1e91170c1d64.png)
+![image](https://user-images.githubusercontent.com/15194725/186262045-b5d29da3-004e-4b09-b259-d7d2b2d41006.png)
+
+Mass Spring system can be used in cloth , wall
+![image](https://user-images.githubusercontent.com/15194725/186262316-06e60ac9-c151-4ccb-89db-0c10e6597d52.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186262823-9eeb5e32-fd4b-4ea0-875e-5b7d94da16d7.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186265171-b9fcf363-57ee-4139-b090-b9c87c90c159.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186265251-770ebbb3-742e-4dc2-9f13-a3433fb8f076.png)
+![image](https://user-images.githubusercontent.com/15194725/186265421-a99a9a2b-b4e9-401c-a28f-4aa20ca945c9.png)
+![image](https://user-images.githubusercontent.com/15194725/186265484-3d49b814-fbd6-4536-b91a-c13b3ae47e18.png)
+![image](https://user-images.githubusercontent.com/15194725/186266235-ca4bd2ed-5f80-4716-a391-43438713dfab.png)
+
+![image](https://user-images.githubusercontent.com/15194725/186266733-d62d5cce-c720-4e89-b7ad-bd2f07e45b1c.png)
